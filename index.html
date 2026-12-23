@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust — Travel Journal & Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="top">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Wanderlust</a>
+      <nav aria-label="Main navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#offers">Tours</a>
+        <a href="#favorites" id="navFavorites">Favorites (0)</a>
+        <a href="#booking">Contact</a>
+      </nav>
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Search city or country..." />
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Field Dispatch · 12 Curated Routes</p>
+          <h1>Routes chosen for light, pace, and table.</h1>
+          <p class="hero-copy">
+            მოგზაურობის არქივი ქალაქების, მთებისა და სანაპიროების მიხედვით ხელმისაწვდომი ფასებით, რეალური ხანგრძლივობითა და პირდაპირი დაჯავშნით.
+          </p>
+          <a href="#destinations" class="btn">Explore Now</a>
+        </div>
+        <div class="hero-photo">
+          <img
+            src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1000&q=80"
+            alt="Mountain towers in Svaneti, Georgia"
+          />
+          <p class="caption" id="heroStats">Svaneti, Georgia — Autumn ridge</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="destinations">
+      <div class="container">
+        <div class="section-head">
+          <h2>Destinations</h2>
+          <p class="meta-note" id="destinationsCount">12 of 12 routes</p>
+        </div>
+        <div class="cards-grid" id="destinationsGrid"></div>
+      </div>
+    </section>
+
+
+    <section id="offers">
+      <div class="container">
+        <div class="section-head">
+          <h2>Special Offers</h2>
+          <p class="meta-note">ფასდაკლებული ტურები</p>
+        </div>
+        <div class="cards-grid" id="offersGrid"></div>
+      </div>
+    </section>
+
+
+    <section id="favorites">
+      <div class="container">
+        <div class="section-head">
+          <h2>Favorites</h2>
+          <p class="meta-note" id="favoritesCount">0 saved</p>
+        </div>
+        <div class="cards-grid" id="favoritesGrid"></div>
+      </div>
+    </section>
+
+
+    <section id="analytics">
+      <div class="container">
+        <div class="section-head">
+          <h2>Catalog Notes</h2>
+          <p class="meta-note">Top rated, total value, short trips, continents</p>
+        </div>
+        <div class="metrics-grid" id="metricsGrid"></div>
+      </div>
+    </section>
+
+
+    <section id="booking">
+      <div class="container">
+        <div class="section-head">
+          <h2>Booking & My Bookings</h2>
+          <p class="meta-note">დაჯავშნის ფორმა და აქტიური ჯავშნები</p>
+        </div>
+        <div class="booking-layout">
+          <form id="bookingForm">
+            <label>
+              მომხმარებლის სახელი (Name)
+              <input type="text" id="customerName" required placeholder="ელისაბედ" />
+            </label>
+            <label>
+              ელფოსტა (Email)
+              <input type="email" id="customerEmail" required placeholder="name@example.com" />
+            </label>
+            <label>
+              არჩეული მიმართულება (Destination)
+              <select id="bookingDestination"></select>
+            </label>
+            <label>
+              მგზავრების რაოდენობა (Guests)
+              <input type="number" id="guestCount" min="1" max="12" value="2" required />
+            </label>
+            <label>
+              მოგზაურობის დღეების რაოდენობა (Days)
+              <input type="number" id="dayCount" min="1" max="30" value="5" required />
+            </label>
+            <button type="submit" class="btn">Checkout</button>
+          </form>
+
+          <div>
+            <div class="bookings-list" id="bookingsList"></div>
+            <div class="booking-total-bar">
+              <span>Total Bookings Value</span>
+              <span id="bookingsTotal">$0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Wanderlust</strong> · Tbilisi · hello@wanderlust.example · +995 32 555 0194
+      </div>
+      <div>
+        <a href="#top">Instagram</a>
+        <a href="#top">Journal</a>
+        <a href="#booking">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="toTopBtn">Top</button>
+
+  <dialog id="detailsModal">
+    <div id="modalContent"></div>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-ghost" id="closeModalBtn">Close</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
